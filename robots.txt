@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-Disallow: /#regalo=
 Sitemap: https://kulhunter.github.io/regalitos/sitemap.xml

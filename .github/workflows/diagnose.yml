@@ -1,0 +1,27 @@
+name: Diagnose Regalitos JS
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Capture syntax error
+        id: syntax
+        run: |
+          if node --check app.js > /tmp/syntax.txt 2>&1; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Publish diagnostic for maintainer
+        if: steps.syntax.outputs.ok == 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "Temporary JS syntax diagnostic" --body "$(cat /tmp/syntax.txt)"

@@ -8,6 +8,7 @@
 - Calendarios con pequeñas sorpresas.
 - Trivias personalizadas para jugar entre personas.
 - Invitaciones interactivas con confirmación por WhatsApp.
+- Mazo Rompehielo con preguntas para conversar en pareja, adaptado desde el proyecto Rompehielo.
 
 ## Cómo funciona
 La persona elige un formato, personaliza el contenido, revisa una vista previa y genera un enlace para compartir. Quien recibe el regalo lo abre en el navegador, sin instalar una aplicación ni crear una cuenta.

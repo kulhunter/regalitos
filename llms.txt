@@ -3,6 +3,7 @@
 > Regalitos es una plataforma para crear regalos digitales personalizados e interactivos en español.
 
 ## Qué ofrece
+- Aventura Pixel: una mini misión interactiva con dos caminos y un final personalizado.
 - Cartas digitales sorpresa.
 - Historias y líneas de tiempo de recuerdos.
 - Calendarios con pequeñas sorpresas.

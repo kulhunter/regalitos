@@ -3,6 +3,7 @@
 Regalitos is a Spanish-language product for creating personalized digital gifts and sharing them through a link. The visual identity is an original 8-bit / pixel-art system, with readable body typography and mobile-first layouts.
 
 ## Gift experiences
+- Aventura Pixel: a branching mini-adventure with choices and a personalized ending.
 - Carta sorpresa: a personal digital letter with recipient, sender, message, optional public image URL and closing.
 - Nuestra historia: a timeline of memories and chapters.
 - Calendario sorpresa: daily surprises that unlock from a selected start date.

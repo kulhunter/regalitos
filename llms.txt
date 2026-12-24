@@ -15,7 +15,7 @@
 La persona elige un formato, personaliza el contenido, revisa una vista previa y genera un enlace para compartir. Quien recibe el regalo lo abre en el navegador, sin instalar una aplicación ni crear una cuenta.
 
 ## Privacidad y limitaciones actuales
-El prototipo publicado codifica el contenido del regalo en el fragmento de la URL. El contenido no se guarda en un servidor de Regalitos. Cualquier persona que tenga el enlace puede abrirlo. El enlace no debe tratarse como almacenamiento cifrado o como un canal para datos sensibles. Las imágenes se enlazan mediante URL pública HTTPS.
+La versión estática publicada codifica el contenido del regalo en el fragmento de la URL. El contenido no se guarda en un servidor de Regalitos. Cualquier persona que tenga el enlace puede abrirlo. El enlace no debe tratarse como almacenamiento cifrado o como un canal para datos sensibles. Las imágenes se enlazan mediante URL pública HTTPS.
 
 ## Sitio
 - Inicio: https://kulhunter.github.io/regalitos/

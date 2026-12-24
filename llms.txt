@@ -1,0 +1,25 @@
+# Regalitos
+
+> Regalitos es una plataforma para crear regalos digitales personalizados e interactivos en español.
+
+## Qué ofrece
+- Cartas digitales sorpresa.
+- Historias y líneas de tiempo de recuerdos.
+- Calendarios con pequeñas sorpresas.
+- Trivias personalizadas para jugar entre personas.
+- Invitaciones interactivas con confirmación por WhatsApp.
+
+## Cómo funciona
+La persona elige un formato, personaliza el contenido, revisa una vista previa y genera un enlace para compartir. Quien recibe el regalo lo abre en el navegador, sin instalar una aplicación ni crear una cuenta.
+
+## Privacidad y limitaciones actuales
+El prototipo publicado codifica el contenido del regalo en el fragmento de la URL. El contenido no se guarda en un servidor de Regalitos. Cualquier persona que tenga el enlace puede abrirlo. El enlace no debe tratarse como almacenamiento cifrado o como un canal para datos sensibles. Las imágenes se enlazan mediante URL pública HTTPS.
+
+## Sitio
+- Inicio: https://kulhunter.github.io/regalitos/
+- Información: https://kulhunter.github.io/regalitos/for-ia/
+
+## Marca
+Nombre: Regalitos
+Idioma principal: español
+Estética: 8-bit / pixel art con tipografía de lectura accesible.
